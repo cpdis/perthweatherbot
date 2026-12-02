@@ -1,79 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24T22:53:27.720696+00:00",
-    "generated_at": "2026-11-24T22:53:27.720696+00:00",
-    "observed_at": "2026-11-24T22:53:19+00:00",
-    "headline": "A mild, open morning",
-    "location": {
-      "name": "Wembley",
-      "latitude": -31.93017390555872,
-      "longitude": 115.8141676080093,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 15.12,
-      "humidity": 80,
-      "cloud_cover_pct": 20,
-      "wind_speed_kmh": 16.668,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-11-24T22:53:19+00:00",
-      "temperature_c": 15.43,
-      "temperature_f": 59.774,
-      "wind_speed_mph": 10.35731,
-      "wind_direction": 190,
-      "description": "few clouds",
-      "sunrise": "2026-11-24T21:05:05+00:00",
-      "sunset": "2026-11-25T11:02:28+00:00",
-      "is_day": true
-    },
-    "report_summary": "Wembley is 15°C with a few clouds and a moderate southerly wind around 17 km/h. It feels close to 15°C.",
-    "color_code": "#A9C9D8"
-  },
-  {
-    "timestamp": "2026-11-25T06:47:01.551708+00:00",
-    "generated_at": "2026-11-25T06:47:01.551708+00:00",
-    "observed_at": "2026-11-25T06:46:54+00:00",
-    "headline": "Clear light, a brisk edge",
-    "location": {
-      "name": "Lathlain",
-      "latitude": -31.9710930866492,
-      "longitude": 115.9089018761668,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 22.1,
-      "humidity": 56,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 29.628000000000004,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-11-25T06:46:54+00:00",
-      "temperature_c": 22.35,
-      "temperature_f": 72.23,
-      "wind_speed_mph": 18.410510000000002,
-      "wind_direction": 240,
-      "description": "clear sky",
-      "sunrise": "2026-11-24T21:04:37+00:00",
-      "sunset": "2026-11-25T11:02:10+00:00",
-      "is_day": true
-    },
-    "report_summary": "Lathlain is clear and about 22°C, with a noticeable south-westerly breeze. The air feels close to the measured temperature.",
-    "color_code": "#8DBBD4"
-  },
-  {
     "timestamp": "2026-11-25T22:06:40.000898+00:00",
     "generated_at": "2026-11-25T22:06:40.000898+00:00",
     "observed_at": "2026-11-25T22:06:31+00:00",
@@ -479,5 +405,42 @@
     },
     "report_summary": "Subiaco is clear and 27.9°C, feeling like 28.6°C. A southwesterly wind is blowing at about 20 km/h.",
     "color_code": "#D7A84A"
+  },
+  {
+    "timestamp": "2026-12-02T11:31:41.267915+00:00",
+    "generated_at": "2026-12-02T11:31:41.267915+00:00",
+    "observed_at": "2026-12-02T11:31:31+00:00",
+    "headline": "A clear, breezy evening",
+    "location": {
+      "name": "Subiaco",
+      "latitude": -31.9496778478625,
+      "longitude": 115.8208070313287,
+      "timezone": "Australia/Perth"
+    },
+    "current_conditions": {
+      "feels_like_c": 19.25,
+      "humidity": 62,
+      "cloud_cover_pct": 0,
+      "wind_speed_kmh": 27.791999999999998,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-02T11:31:31+00:00",
+      "temperature_c": 19.61,
+      "temperature_f": 67.298,
+      "wind_speed_mph": 17.26964,
+      "wind_direction": 210,
+      "description": "clear sky",
+      "sunrise": "2026-12-01T21:03:43+00:00",
+      "sunset": "2026-12-02T11:08:33+00:00",
+      "is_day": false
+    },
+    "report_summary": "Subiaco is clear at 19.6°C, feeling close to 19°C. A south-southwesterly wind is blowing around 28 km/h.",
+    "color_code": "#263B52"
   }
 ]
