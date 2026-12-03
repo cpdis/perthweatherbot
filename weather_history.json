@@ -1,79 +1,5 @@
 [
   {
-    "timestamp": "2026-11-25T22:06:40.000898+00:00",
-    "generated_at": "2026-11-25T22:06:40.000898+00:00",
-    "observed_at": "2026-11-25T22:06:31+00:00",
-    "headline": "A quiet clear morning",
-    "location": {
-      "name": "Subiaco",
-      "latitude": -31.94966767060214,
-      "longitude": 115.8208112618835,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 14.44,
-      "humidity": 78,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 1.62,
-      "wind_gust_kmh": 6.444,
-      "wind_gust_mph": 4.004230000000001,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-11-25T22:06:31+00:00",
-      "temperature_c": 14.86,
-      "temperature_f": 58.748000000000005,
-      "wind_speed_mph": 1.00665,
-      "wind_direction": 0,
-      "description": "clear sky",
-      "sunrise": "2026-11-25T21:04:44+00:00",
-      "sunset": "2026-11-26T11:03:22+00:00",
-      "is_day": true
-    },
-    "report_summary": "Subiaco is clear at 14.9°C, with very light winds. The air feels close to 14.4°C.",
-    "color_code": "#E6B66A"
-  },
-  {
-    "timestamp": "2026-11-26T06:38:11.632456+00:00",
-    "generated_at": "2026-11-26T06:38:11.632456+00:00",
-    "observed_at": "2026-11-26T06:38:05+00:00",
-    "headline": "Clear light, a brisk breeze",
-    "location": {
-      "name": "Perth",
-      "latitude": -31.95400064828007,
-      "longitude": 115.8525906502292,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 22.97,
-      "humidity": 51,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 29.628000000000004,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-11-26T06:38:05+00:00",
-      "temperature_c": 23.26,
-      "temperature_f": 73.868,
-      "wind_speed_mph": 18.410510000000002,
-      "wind_direction": 240,
-      "description": "clear sky",
-      "sunrise": "2026-11-25T21:04:36+00:00",
-      "sunset": "2026-11-26T11:03:15+00:00",
-      "is_day": true
-    },
-    "report_summary": "Perth is clear at 23°C, with humidity at 51%. A southwesterly wind is blowing around 30 km/h.",
-    "color_code": "#D9A85F"
-  },
-  {
     "timestamp": "2026-11-26T22:04:59.583123+00:00",
     "generated_at": "2026-11-26T22:04:59.583123+00:00",
     "observed_at": "2026-11-26T22:04:51+00:00",
@@ -442,5 +368,42 @@
     },
     "report_summary": "Subiaco is clear at 19.6°C, feeling close to 19°C. A south-southwesterly wind is blowing around 28 km/h.",
     "color_code": "#263B52"
+  },
+  {
+    "timestamp": "2026-12-03T15:34:05.478807+00:00",
+    "generated_at": "2026-12-03T15:34:05.478807+00:00",
+    "observed_at": "2026-12-03T15:33:53+00:00",
+    "headline": "A clear, mild night",
+    "location": {
+      "name": "Subiaco",
+      "latitude": -31.9496832473177,
+      "longitude": 115.8207974854575,
+      "timezone": "Australia/Perth"
+    },
+    "current_conditions": {
+      "feels_like_c": 18.97,
+      "humidity": 75,
+      "cloud_cover_pct": 0,
+      "wind_speed_kmh": 16.668,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-03T15:33:53+00:00",
+      "temperature_c": 19.05,
+      "temperature_f": 66.29,
+      "wind_speed_mph": 10.35731,
+      "wind_direction": 190,
+      "description": "clear sky",
+      "sunrise": "2026-12-02T21:03:39+00:00",
+      "sunset": "2026-12-03T11:09:23+00:00",
+      "is_day": false
+    },
+    "report_summary": "Subiaco is currently clear and about 19°C, with a southerly breeze near 17 km/h.",
+    "color_code": "#263B55"
   }
 ]
