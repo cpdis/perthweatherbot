@@ -1,79 +1,5 @@
 [
   {
-    "timestamp": "2026-11-26T22:04:59.583123+00:00",
-    "generated_at": "2026-11-26T22:04:59.583123+00:00",
-    "observed_at": "2026-11-26T22:04:51+00:00",
-    "headline": "Pale dawn, quiet air",
-    "location": {
-      "name": "Cottesloe",
-      "latitude": -31.99601396771822,
-      "longitude": 115.7521420825879,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 14.26,
-      "humidity": 77,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 4.824000000000001,
-      "wind_gust_kmh": 9.648000000000001,
-      "wind_gust_mph": 5.99516,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-11-26T22:04:51+00:00",
-      "temperature_c": 14.72,
-      "temperature_f": 58.496,
-      "wind_speed_mph": 2.99758,
-      "wind_direction": 199,
-      "description": "clear sky",
-      "sunrise": "2026-11-26T21:04:40+00:00",
-      "sunset": "2026-11-27T11:04:38+00:00",
-      "is_day": true
-    },
-    "report_summary": "Cottesloe is clear at 14.7°C, feeling close to 14°C, with a light southerly breeze. The morning is beginning under a cloudless sky.",
-    "color_code": "#B8DCE8"
-  },
-  {
-    "timestamp": "2026-11-27T06:28:33.397496+00:00",
-    "generated_at": "2026-11-27T06:28:33.397496+00:00",
-    "observed_at": "2026-11-27T06:28:25+00:00",
-    "headline": "Clear sky, brisk breeze",
-    "location": {
-      "name": "Subiaco",
-      "latitude": -31.94970591896953,
-      "longitude": 115.8206659554062,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 24.58,
-      "humidity": 49,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 33.336,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-11-27T06:28:25+00:00",
-      "temperature_c": 24.77,
-      "temperature_f": 76.586,
-      "wind_speed_mph": 20.71462,
-      "wind_direction": 240,
-      "description": "clear sky",
-      "sunrise": "2026-11-26T21:04:30+00:00",
-      "sunset": "2026-11-27T11:04:15+00:00",
-      "is_day": true
-    },
-    "report_summary": "Subiaco is clear and about 25°C, feeling much the same. A southwesterly wind is blowing around 33 km/h.",
-    "color_code": "#D5A85B"
-  },
-  {
     "timestamp": "2026-11-27T21:47:26.320247+00:00",
     "generated_at": "2026-11-27T21:47:26.320247+00:00",
     "observed_at": "2026-11-27T21:47:19+00:00",
@@ -405,5 +331,42 @@
     },
     "report_summary": "Subiaco is currently clear and about 19°C, with a southerly breeze near 17 km/h.",
     "color_code": "#263B55"
+  },
+  {
+    "timestamp": "2026-12-04T12:45:36.174684+00:00",
+    "generated_at": "2026-12-04T12:45:36.174684+00:00",
+    "observed_at": "2026-12-04T12:45:30+00:00",
+    "headline": "Clear evening, lingering warmth",
+    "location": {
+      "name": "Subiaco",
+      "latitude": -31.94967978176128,
+      "longitude": 115.8208274471187,
+      "timezone": "Australia/Perth"
+    },
+    "current_conditions": {
+      "feels_like_c": 24.56,
+      "humidity": 68,
+      "cloud_cover_pct": 0,
+      "wind_speed_kmh": 16.668,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-04T12:45:30+00:00",
+      "temperature_c": 24.3,
+      "temperature_f": 75.74000000000001,
+      "wind_speed_mph": 10.35731,
+      "wind_direction": 210,
+      "description": "clear sky",
+      "sunrise": "2026-12-03T21:03:36+00:00",
+      "sunset": "2026-12-04T11:10:12+00:00",
+      "is_day": false
+    },
+    "report_summary": "Subiaco is clear and 24°C, with a light-to-moderate southerly breeze around 17 km/h. It feels close to the air temperature.",
+    "color_code": "#E5A85B"
   }
 ]
