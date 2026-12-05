@@ -1,79 +1,5 @@
 [
   {
-    "timestamp": "2026-11-28T06:03:37.928664+00:00",
-    "generated_at": "2026-11-28T06:03:37.928664+00:00",
-    "observed_at": "2026-11-28T06:03:27+00:00",
-    "headline": "Clear, breezy afternoon",
-    "location": {
-      "name": "Subiaco",
-      "latitude": -31.95142393292344,
-      "longitude": 115.8222713516565,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 27,
-      "humidity": 40,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 27.791999999999998,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-11-28T06:03:27+00:00",
-      "temperature_c": 27.18,
-      "temperature_f": 80.924,
-      "wind_speed_mph": 17.26964,
-      "wind_direction": 240,
-      "description": "clear sky",
-      "sunrise": "2026-11-27T21:04:16+00:00",
-      "sunset": "2026-11-28T11:05:07+00:00",
-      "is_day": true
-    },
-    "report_summary": "Subiaco is clear and about 27°C, with humidity near 40%. A southwesterly wind is blowing around 28 km/h.",
-    "color_code": "#E7B85C"
-  },
-  {
-    "timestamp": "2026-11-28T20:42:59.696113+00:00",
-    "generated_at": "2026-11-28T20:42:59.696113+00:00",
-    "observed_at": "2026-11-28T20:42:52+00:00",
-    "headline": "Still, clear dawn",
-    "location": {
-      "name": "Subiaco",
-      "latitude": -31.94970456424109,
-      "longitude": 115.820698869916,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 19.06,
-      "humidity": 48,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 20.376,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-11-28T20:42:52+00:00",
-      "temperature_c": 19.77,
-      "temperature_f": 67.586,
-      "wind_speed_mph": 12.661420000000001,
-      "wind_direction": 90,
-      "description": "clear sky",
-      "sunrise": "2026-11-28T21:04:06+00:00",
-      "sunset": "2026-11-29T11:06:00+00:00",
-      "is_day": false
-    },
-    "report_summary": "Subiaco is clear at about 20°C, with an easterly breeze near 20 km/h. It feels close to 19°C.",
-    "color_code": "#D8E7F0"
-  },
-  {
     "timestamp": "2026-11-29T05:22:20.912344+00:00",
     "generated_at": "2026-11-29T05:22:20.912344+00:00",
     "observed_at": "2026-11-29T05:22:11+00:00",
@@ -405,5 +331,42 @@
     },
     "report_summary": "Subiaco is clear and about 25°C, with a brisk southwesterly wind near 28 km/h.",
     "color_code": "#87CEEB"
+  },
+  {
+    "timestamp": "2026-12-05T21:05:22.054796+00:00",
+    "generated_at": "2026-12-05T21:05:22.054796+00:00",
+    "observed_at": "2026-12-05T21:05:15+00:00",
+    "headline": "A clear, quiet dawn",
+    "location": {
+      "name": "Subiaco",
+      "latitude": -31.94969891992545,
+      "longitude": 115.8207412006197,
+      "timezone": "Australia/Perth"
+    },
+    "current_conditions": {
+      "feels_like_c": 17.73,
+      "humidity": 81,
+      "cloud_cover_pct": 0,
+      "wind_speed_kmh": 5.5440000000000005,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-05T21:05:15+00:00",
+      "temperature_c": 17.78,
+      "temperature_f": 64.004,
+      "wind_speed_mph": 3.44498,
+      "wind_direction": 90,
+      "description": "clear sky",
+      "sunrise": "2026-12-05T21:03:37+00:00",
+      "sunset": "2026-12-06T11:11:49+00:00",
+      "is_day": true
+    },
+    "report_summary": "Subiaco is clear at about 18°C, with light easterly winds. The air feels mild in the early morning.",
+    "color_code": "#E8B66A"
   }
 ]
