@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T21:05:14.584037",
+  "timestamp": "2026-12-06T05:36:10.136065",
   "overall_status": "healthy",
   "summary": {
     "total_checks": 5,
@@ -14,7 +14,7 @@
       "details": [
         "OpenWeather API key configured",
         "OpenAI API key configured",
-        "Location: Subiaco"
+        "Location: City Beach"
       ]
     },
     {
@@ -41,7 +41,7 @@
     {
       "name": "OpenWeather API",
       "status": "healthy",
-      "response_time_ms": 76.92599999999999,
+      "response_time_ms": 99.502,
       "details": "HTTP 200"
     }
   ]
