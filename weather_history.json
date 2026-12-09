@@ -405,5 +405,42 @@
     },
     "report_summary": "Wembley is clear and about 30°C, feeling near 31°C, with a moderate breeze. The air is dryish at 49% humidity.",
     "color_code": "#E8A84A"
+  },
+  {
+    "timestamp": "2026-12-09T09:21:20.527681+00:00",
+    "generated_at": "2026-12-09T09:21:20.527681+00:00",
+    "observed_at": "2026-12-09T09:21:11+00:00",
+    "headline": "Clear light over Fremantle",
+    "location": {
+      "name": "Fremantle",
+      "latitude": -32.05622358612594,
+      "longitude": 115.7448141326272,
+      "timezone": "Australia/Perth"
+    },
+    "current_conditions": {
+      "feels_like_c": 30.33,
+      "humidity": 48,
+      "cloud_cover_pct": 6,
+      "wind_speed_kmh": 16.668,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-09T09:21:11+00:00",
+      "temperature_c": 29.7,
+      "temperature_f": 85.46000000000001,
+      "wind_speed_mph": 10.35731,
+      "wind_direction": 220,
+      "description": "clear sky",
+      "sunrise": "2026-12-08T21:03:53+00:00",
+      "sunset": "2026-12-09T11:14:41+00:00",
+      "is_day": true
+    },
+    "report_summary": "At 5:21 pm, Fremantle is clear and 29.7°C, with a southwesterly breeze around 17 km/h. It feels close to 30°C.",
+    "color_code": "#E6B86A"
   }
 ]
