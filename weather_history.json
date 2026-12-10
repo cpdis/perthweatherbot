@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-02T11:31:41.267915+00:00",
-    "generated_at": "2026-12-02T11:31:41.267915+00:00",
-    "observed_at": "2026-12-02T11:31:31+00:00",
-    "headline": "A clear, breezy evening",
-    "location": {
-      "name": "Subiaco",
-      "latitude": -31.9496778478625,
-      "longitude": 115.8208070313287,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 19.25,
-      "humidity": 62,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 27.791999999999998,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-02T11:31:31+00:00",
-      "temperature_c": 19.61,
-      "temperature_f": 67.298,
-      "wind_speed_mph": 17.26964,
-      "wind_direction": 210,
-      "description": "clear sky",
-      "sunrise": "2026-12-01T21:03:43+00:00",
-      "sunset": "2026-12-02T11:08:33+00:00",
-      "is_day": false
-    },
-    "report_summary": "Subiaco is clear at 19.6°C, feeling close to 19°C. A south-southwesterly wind is blowing around 28 km/h.",
-    "color_code": "#263B52"
-  },
-  {
     "timestamp": "2026-12-03T15:34:05.478807+00:00",
     "generated_at": "2026-12-03T15:34:05.478807+00:00",
     "observed_at": "2026-12-03T15:33:53+00:00",
@@ -442,5 +405,42 @@
     },
     "report_summary": "At 5:21 pm, Fremantle is clear and 29.7°C, with a southwesterly breeze around 17 km/h. It feels close to 30°C.",
     "color_code": "#E6B86A"
+  },
+  {
+    "timestamp": "2026-12-10T03:53:50.392395+00:00",
+    "generated_at": "2026-12-10T03:53:50.392395+00:00",
+    "observed_at": "2026-12-10T03:53:42+00:00",
+    "headline": "Bright beneath a moving sky",
+    "location": {
+      "name": "Subiaco",
+      "latitude": -31.94966088588583,
+      "longitude": 115.8207786828782,
+      "timezone": "Australia/Perth"
+    },
+    "current_conditions": {
+      "feels_like_c": 24.87,
+      "humidity": 56,
+      "cloud_cover_pct": 75,
+      "wind_speed_kmh": 29.628000000000004,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-10T03:53:42+00:00",
+      "temperature_c": 24.87,
+      "temperature_f": 76.766,
+      "wind_speed_mph": 18.410510000000002,
+      "wind_direction": 290,
+      "description": "broken clouds",
+      "sunrise": "2026-12-09T21:03:59+00:00",
+      "sunset": "2026-12-10T11:14:51+00:00",
+      "is_day": true
+    },
+    "report_summary": "Subiaco is 24.9°C with broken clouds and a westerly wind around 30 km/h. It feels close to 25°C.",
+    "color_code": "#8FAFC1"
   }
 ]

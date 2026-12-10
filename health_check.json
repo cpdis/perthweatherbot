@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T09:21:10.426483",
+  "timestamp": "2026-12-10T03:53:42.291995",
   "overall_status": "healthy",
   "summary": {
     "total_checks": 5,
@@ -14,7 +14,7 @@
       "details": [
         "OpenWeather API key configured",
         "OpenAI API key configured",
-        "Location: Fremantle"
+        "Location: Subiaco"
       ]
     },
     {
@@ -41,7 +41,7 @@
     {
       "name": "OpenWeather API",
       "status": "healthy",
-      "response_time_ms": 200.398,
+      "response_time_ms": 185.90499999999997,
       "details": "HTTP 200"
     }
   ]
