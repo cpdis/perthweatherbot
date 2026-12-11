@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T03:53:42.291995",
+  "timestamp": "2026-12-11T06:21:28.383927",
   "overall_status": "healthy",
   "summary": {
     "total_checks": 5,
@@ -14,7 +14,7 @@
       "details": [
         "OpenWeather API key configured",
         "OpenAI API key configured",
-        "Location: Subiaco"
+        "Location: Leederville"
       ]
     },
     {
@@ -41,7 +41,7 @@
     {
       "name": "OpenWeather API",
       "status": "healthy",
-      "response_time_ms": 185.90499999999997,
+      "response_time_ms": 73.46900000000001,
       "details": "HTTP 200"
     }
   ]

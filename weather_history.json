@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-03T15:34:05.478807+00:00",
-    "generated_at": "2026-12-03T15:34:05.478807+00:00",
-    "observed_at": "2026-12-03T15:33:53+00:00",
-    "headline": "A clear, mild night",
-    "location": {
-      "name": "Subiaco",
-      "latitude": -31.9496832473177,
-      "longitude": 115.8207974854575,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 18.97,
-      "humidity": 75,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 16.668,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-03T15:33:53+00:00",
-      "temperature_c": 19.05,
-      "temperature_f": 66.29,
-      "wind_speed_mph": 10.35731,
-      "wind_direction": 190,
-      "description": "clear sky",
-      "sunrise": "2026-12-02T21:03:39+00:00",
-      "sunset": "2026-12-03T11:09:23+00:00",
-      "is_day": false
-    },
-    "report_summary": "Subiaco is currently clear and about 19°C, with a southerly breeze near 17 km/h.",
-    "color_code": "#263B55"
-  },
-  {
     "timestamp": "2026-12-04T12:45:36.174684+00:00",
     "generated_at": "2026-12-04T12:45:36.174684+00:00",
     "observed_at": "2026-12-04T12:45:30+00:00",
@@ -442,5 +405,42 @@
     },
     "report_summary": "Subiaco is 24.9°C with broken clouds and a westerly wind around 30 km/h. It feels close to 25°C.",
     "color_code": "#8FAFC1"
+  },
+  {
+    "timestamp": "2026-12-11T06:21:36.738092+00:00",
+    "generated_at": "2026-12-11T06:21:36.738092+00:00",
+    "observed_at": "2026-12-11T06:21:28+00:00",
+    "headline": "A breezy, cloud-softened afternoon",
+    "location": {
+      "name": "Leederville",
+      "latitude": -31.93432140809819,
+      "longitude": 115.8405408645874,
+      "timezone": "Australia/Perth"
+    },
+    "current_conditions": {
+      "feels_like_c": 24.51,
+      "humidity": 58,
+      "cloud_cover_pct": 75,
+      "wind_speed_kmh": 25.92,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-11T06:21:28+00:00",
+      "temperature_c": 24.49,
+      "temperature_f": 76.082,
+      "wind_speed_mph": 16.1064,
+      "wind_direction": 250,
+      "description": "broken clouds",
+      "sunrise": "2026-12-10T21:04:07+00:00",
+      "sunset": "2026-12-11T11:15:27+00:00",
+      "is_day": true
+    },
+    "report_summary": "Leederville is 24.5°C with broken cloud and a westerly wind around 26 km/h. It feels close to the measured temperature.",
+    "color_code": "#8FA8B8"
   }
 ]
