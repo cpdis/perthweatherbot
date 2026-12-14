@@ -1,79 +1,5 @@
 [
   {
-    "timestamp": "2026-12-06T05:36:19.788514+00:00",
-    "generated_at": "2026-12-06T05:36:19.788514+00:00",
-    "observed_at": "2026-12-06T05:36:11+00:00",
-    "headline": "Bright, warm afternoon",
-    "location": {
-      "name": "City Beach",
-      "latitude": -31.94260723370226,
-      "longitude": 115.7540782459043,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 32.8,
-      "humidity": 48,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 24.12,
-      "wind_gust_kmh": 18.503999999999998,
-      "wind_gust_mph": 11.49818,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-06T05:36:11+00:00",
-      "temperature_c": 31.35,
-      "temperature_f": 88.43,
-      "wind_speed_mph": 14.987900000000002,
-      "wind_direction": 222,
-      "description": "clear sky",
-      "sunrise": "2026-12-05T21:03:54+00:00",
-      "sunset": "2026-12-06T11:12:04+00:00",
-      "is_day": true
-    },
-    "report_summary": "At City Beach, it is clear and 31°C, with a southwesterly breeze around 24 km/h. It feels closer to 33°C.",
-    "color_code": "#4A9BC8"
-  },
-  {
-    "timestamp": "2026-12-06T21:03:21.300285+00:00",
-    "generated_at": "2026-12-06T21:03:21.300285+00:00",
-    "observed_at": "2026-12-06T21:03:09+00:00",
-    "headline": "A clear, breezy dawn",
-    "location": {
-      "name": "Subiaco",
-      "latitude": -31.94969593594202,
-      "longitude": 115.8206792309554,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 21.31,
-      "humidity": 58,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 24.084000000000003,
-      "wind_gust_kmh": 50.004000000000005,
-      "wind_gust_mph": 31.071930000000002,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-06T21:03:09+00:00",
-      "temperature_c": 21.58,
-      "temperature_f": 70.844,
-      "wind_speed_mph": 14.965530000000001,
-      "wind_direction": 70,
-      "description": "clear sky",
-      "sunrise": "2026-12-06T21:03:40+00:00",
-      "sunset": "2026-12-07T11:12:36+00:00",
-      "is_day": false
-    },
-    "report_summary": "Subiaco is clear and 21.6°C, with a steady 24 km/h wind and gusts near 50 km/h. The air feels close to 21°C.",
-    "color_code": "#A9C7D8"
-  },
-  {
     "timestamp": "2026-12-07T05:57:28.271307+00:00",
     "generated_at": "2026-12-07T05:57:28.271307+00:00",
     "observed_at": "2026-12-07T05:52:36+00:00",
@@ -368,5 +294,42 @@
     },
     "report_summary": "Wembley Downs is clear and 23.3°C, with a westerly wind around 28 km/h. It feels close to the measured temperature.",
     "color_code": "#87B8D8"
+  },
+  {
+    "timestamp": "2026-12-14T04:05:38.701514+00:00",
+    "generated_at": "2026-12-14T04:05:38.701514+00:00",
+    "observed_at": "2026-12-14T04:05:29+00:00",
+    "headline": "Clear light over Perth",
+    "location": {
+      "name": "Perth",
+      "latitude": -31.95403514250888,
+      "longitude": 115.8526122259038,
+      "timezone": "Australia/Perth"
+    },
+    "current_conditions": {
+      "feels_like_c": 25,
+      "humidity": 48,
+      "cloud_cover_pct": 0,
+      "wind_speed_kmh": 24.084000000000003,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-14T04:05:29+00:00",
+      "temperature_c": 25.17,
+      "temperature_f": 77.30600000000001,
+      "wind_speed_mph": 14.965530000000001,
+      "wind_direction": 230,
+      "description": "clear sky",
+      "sunrise": "2026-12-13T21:04:41+00:00",
+      "sunset": "2026-12-14T11:17:30+00:00",
+      "is_day": true
+    },
+    "report_summary": "Perth is clear and about 25°C, feeling close to the air temperature. A southwesterly breeze is blowing at around 24 km/h.",
+    "color_code": "#E9B96E"
   }
 ]
