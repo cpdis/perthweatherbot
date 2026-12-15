@@ -1,79 +1,5 @@
 [
   {
-    "timestamp": "2026-12-07T05:57:28.271307+00:00",
-    "generated_at": "2026-12-07T05:57:28.271307+00:00",
-    "observed_at": "2026-12-07T05:52:36+00:00",
-    "headline": "Heat over clear skies",
-    "location": {
-      "name": "Perth",
-      "latitude": -31.95507500180714,
-      "longitude": 115.8552042132769,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 39.3,
-      "humidity": 21,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 11.124,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-07T05:52:36+00:00",
-      "temperature_c": 39.73,
-      "temperature_f": 103.514,
-      "wind_speed_mph": 6.91233,
-      "wind_direction": 310,
-      "description": "clear sky",
-      "sunrise": "2026-12-06T21:03:29+00:00",
-      "sunset": "2026-12-07T11:12:27+00:00",
-      "is_day": true
-    },
-    "report_summary": "Perth is clear and very hot at 39.7°C, with a feels-like reading of 39.3°C. Humidity is 21% and winds are light at about 11 km/h.",
-    "color_code": "#D98A45"
-  },
-  {
-    "timestamp": "2026-12-08T02:45:29.133973+00:00",
-    "generated_at": "2026-12-08T02:45:29.133973+00:00",
-    "observed_at": "2026-12-08T02:45:22+00:00",
-    "headline": "Clear, bright heat",
-    "location": {
-      "name": "Subiaco",
-      "latitude": -31.9497130976724,
-      "longitude": 115.8208379095515,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 36.97,
-      "humidity": 33,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 16.668,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-08T02:45:22+00:00",
-      "temperature_c": 36.01,
-      "temperature_f": 96.818,
-      "wind_speed_mph": 10.35731,
-      "wind_direction": 80,
-      "description": "clear sky",
-      "sunrise": "2026-12-07T21:03:45+00:00",
-      "sunset": "2026-12-08T11:13:22+00:00",
-      "is_day": true
-    },
-    "report_summary": "Subiaco is clear and 36°C, with a moderate breeze. The air feels close to 37°C.",
-    "color_code": "#E9A84A"
-  },
-  {
     "timestamp": "2026-12-08T23:53:30.479389+00:00",
     "generated_at": "2026-12-08T23:53:30.479389+00:00",
     "observed_at": "2026-12-08T23:53:23+00:00",
@@ -331,5 +257,42 @@
     },
     "report_summary": "Perth is clear and about 25°C, feeling close to the air temperature. A southwesterly breeze is blowing at around 24 km/h.",
     "color_code": "#E9B96E"
+  },
+  {
+    "timestamp": "2026-12-15T10:30:54.352497+00:00",
+    "generated_at": "2026-12-15T10:30:54.352497+00:00",
+    "observed_at": "2026-12-15T10:25:39+00:00",
+    "headline": "Evening under a clear sky",
+    "location": {
+      "name": "Subiaco",
+      "latitude": -31.94969248702938,
+      "longitude": 115.8209131946343,
+      "timezone": "Australia/Perth"
+    },
+    "current_conditions": {
+      "feels_like_c": 21.01,
+      "humidity": 63,
+      "cloud_cover_pct": 0,
+      "wind_speed_kmh": 33.336,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-15T10:25:39+00:00",
+      "temperature_c": 21.19,
+      "temperature_f": 70.142,
+      "wind_speed_mph": 20.71462,
+      "wind_direction": 230,
+      "description": "clear sky",
+      "sunrise": "2026-12-14T21:05:06+00:00",
+      "sunset": "2026-12-15T11:18:18+00:00",
+      "is_day": true
+    },
+    "report_summary": "Subiaco is clear at about 21°C, with a brisk wind around 33 km/h. It feels close to the measured temperature.",
+    "color_code": "#536C82"
   }
 ]
