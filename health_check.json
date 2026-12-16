@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T10:30:43.173429",
+  "timestamp": "2026-12-16T06:18:22.958722",
   "overall_status": "healthy",
   "summary": {
     "total_checks": 5,
@@ -14,7 +14,7 @@
       "details": [
         "OpenWeather API key configured",
         "OpenAI API key configured",
-        "Location: Subiaco"
+        "Location: Shenton Park"
       ]
     },
     {
@@ -41,7 +41,7 @@
     {
       "name": "OpenWeather API",
       "status": "healthy",
-      "response_time_ms": 283.077,
+      "response_time_ms": 128.31699999999998,
       "details": "HTTP 200"
     }
   ]

@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08T23:53:30.479389+00:00",
-    "generated_at": "2026-12-08T23:53:30.479389+00:00",
-    "observed_at": "2026-12-08T23:53:23+00:00",
-    "headline": "Bright, warm morning",
-    "location": {
-      "name": "Wembley",
-      "latitude": -31.92974689768285,
-      "longitude": 115.8049009790745,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 31.11,
-      "humidity": 49,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 18.503999999999998,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-08T23:53:23+00:00",
-      "temperature_c": 30.15,
-      "temperature_f": 86.27,
-      "wind_speed_mph": 11.49818,
-      "wind_direction": 50,
-      "description": "clear sky",
-      "sunrise": "2026-12-08T21:03:58+00:00",
-      "sunset": "2026-12-09T11:14:08+00:00",
-      "is_day": true
-    },
-    "report_summary": "Wembley is clear and about 30°C, feeling near 31°C, with a moderate breeze. The air is dryish at 49% humidity.",
-    "color_code": "#E8A84A"
-  },
-  {
     "timestamp": "2026-12-09T09:21:20.527681+00:00",
     "generated_at": "2026-12-09T09:21:20.527681+00:00",
     "observed_at": "2026-12-09T09:21:11+00:00",
@@ -294,5 +257,42 @@
     },
     "report_summary": "Subiaco is clear at about 21°C, with a brisk wind around 33 km/h. It feels close to the measured temperature.",
     "color_code": "#536C82"
+  },
+  {
+    "timestamp": "2026-12-16T06:18:31.547040+00:00",
+    "generated_at": "2026-12-16T06:18:31.547040+00:00",
+    "observed_at": "2026-12-16T06:18:23+00:00",
+    "headline": "Clear, wind-brushed afternoon",
+    "location": {
+      "name": "Shenton Park",
+      "latitude": -31.95662982819589,
+      "longitude": 115.8200428736718,
+      "timezone": "Australia/Perth"
+    },
+    "current_conditions": {
+      "feels_like_c": 28.91,
+      "humidity": 48,
+      "cloud_cover_pct": 0,
+      "wind_speed_kmh": 31.5,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-16T06:18:23+00:00",
+      "temperature_c": 28.57,
+      "temperature_f": 83.426,
+      "wind_speed_mph": 19.57375,
+      "wind_direction": 240,
+      "description": "clear sky",
+      "sunrise": "2026-12-15T21:05:24+00:00",
+      "sunset": "2026-12-16T11:18:55+00:00",
+      "is_day": true
+    },
+    "report_summary": "Shenton Park is clear and 28.6°C, with a feels-like temperature near 29°C. The wind is brisk at 31.5 km/h.",
+    "color_code": "#D7A95B"
   }
 ]
