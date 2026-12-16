@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-09T09:21:20.527681+00:00",
-    "generated_at": "2026-12-09T09:21:20.527681+00:00",
-    "observed_at": "2026-12-09T09:21:11+00:00",
-    "headline": "Clear light over Fremantle",
-    "location": {
-      "name": "Fremantle",
-      "latitude": -32.05622358612594,
-      "longitude": 115.7448141326272,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 30.33,
-      "humidity": 48,
-      "cloud_cover_pct": 6,
-      "wind_speed_kmh": 16.668,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-09T09:21:11+00:00",
-      "temperature_c": 29.7,
-      "temperature_f": 85.46000000000001,
-      "wind_speed_mph": 10.35731,
-      "wind_direction": 220,
-      "description": "clear sky",
-      "sunrise": "2026-12-08T21:03:53+00:00",
-      "sunset": "2026-12-09T11:14:41+00:00",
-      "is_day": true
-    },
-    "report_summary": "At 5:21 pm, Fremantle is clear and 29.7°C, with a southwesterly breeze around 17 km/h. It feels close to 30°C.",
-    "color_code": "#E6B86A"
-  },
-  {
     "timestamp": "2026-12-10T03:53:50.392395+00:00",
     "generated_at": "2026-12-10T03:53:50.392395+00:00",
     "observed_at": "2026-12-10T03:53:42+00:00",
@@ -294,5 +257,42 @@
     },
     "report_summary": "Shenton Park is clear and 28.6°C, with a feels-like temperature near 29°C. The wind is brisk at 31.5 km/h.",
     "color_code": "#D7A95B"
+  },
+  {
+    "timestamp": "2026-12-16T21:29:55.975796+00:00",
+    "generated_at": "2026-12-16T21:29:55.975796+00:00",
+    "observed_at": "2026-12-16T21:29:43+00:00",
+    "headline": "Dawn under scattered cloud",
+    "location": {
+      "name": "Subiaco",
+      "latitude": -31.9496967304938,
+      "longitude": 115.8206634728019,
+      "timezone": "Australia/Perth"
+    },
+    "current_conditions": {
+      "feels_like_c": 19.13,
+      "humidity": 67,
+      "cloud_cover_pct": 31,
+      "wind_speed_kmh": 25.92,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-16T21:29:43+00:00",
+      "temperature_c": 19.39,
+      "temperature_f": 66.902,
+      "wind_speed_mph": 16.1064,
+      "wind_direction": 100,
+      "description": "scattered clouds",
+      "sunrise": "2026-12-16T21:05:45+00:00",
+      "sunset": "2026-12-17T11:19:30+00:00",
+      "is_day": true
+    },
+    "report_summary": "Subiaco is 19°C with scattered clouds and a moderate easterly wind of about 26 km/h. Humidity is 67%.",
+    "color_code": "#9AAFC2"
   }
 ]
