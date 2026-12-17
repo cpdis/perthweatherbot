@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10T03:53:50.392395+00:00",
-    "generated_at": "2026-12-10T03:53:50.392395+00:00",
-    "observed_at": "2026-12-10T03:53:42+00:00",
-    "headline": "Bright beneath a moving sky",
-    "location": {
-      "name": "Subiaco",
-      "latitude": -31.94966088588583,
-      "longitude": 115.8207786828782,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 24.87,
-      "humidity": 56,
-      "cloud_cover_pct": 75,
-      "wind_speed_kmh": 29.628000000000004,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-10T03:53:42+00:00",
-      "temperature_c": 24.87,
-      "temperature_f": 76.766,
-      "wind_speed_mph": 18.410510000000002,
-      "wind_direction": 290,
-      "description": "broken clouds",
-      "sunrise": "2026-12-09T21:03:59+00:00",
-      "sunset": "2026-12-10T11:14:51+00:00",
-      "is_day": true
-    },
-    "report_summary": "Subiaco is 24.9°C with broken clouds and a westerly wind around 30 km/h. It feels close to 25°C.",
-    "color_code": "#8FAFC1"
-  },
-  {
     "timestamp": "2026-12-11T06:21:36.738092+00:00",
     "generated_at": "2026-12-11T06:21:36.738092+00:00",
     "observed_at": "2026-12-11T06:21:28+00:00",
@@ -294,5 +257,42 @@
     },
     "report_summary": "Subiaco is 19°C with scattered clouds and a moderate easterly wind of about 26 km/h. Humidity is 67%.",
     "color_code": "#9AAFC2"
+  },
+  {
+    "timestamp": "2026-12-17T04:30:19.197091+00:00",
+    "generated_at": "2026-12-17T04:30:19.197091+00:00",
+    "observed_at": "2026-12-17T04:30:09+00:00",
+    "headline": "Clear heat over Perth",
+    "location": {
+      "name": "Perth",
+      "latitude": -31.95402886643329,
+      "longitude": 115.8528455069949,
+      "timezone": "Australia/Perth"
+    },
+    "current_conditions": {
+      "feels_like_c": 35.42,
+      "humidity": 33,
+      "cloud_cover_pct": 0,
+      "wind_speed_kmh": 12.96,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-17T04:30:09+00:00",
+      "temperature_c": 35.05,
+      "temperature_f": 95.09,
+      "wind_speed_mph": 8.0532,
+      "wind_direction": 70,
+      "description": "clear sky",
+      "sunrise": "2026-12-16T21:05:36+00:00",
+      "sunset": "2026-12-17T11:19:23+00:00",
+      "is_day": true
+    },
+    "report_summary": "At 12:30, Perth is clear and about 35°C, with a light breeze and low humidity. It feels similarly hot.",
+    "color_code": "#E9A85B"
   }
 ]
