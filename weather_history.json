@@ -331,5 +331,42 @@
     },
     "report_summary": "Subiaco is overcast at 26.9°C, with a light northerly breeze around 9 km/h. It feels close to 28°C.",
     "color_code": "#718696"
+  },
+  {
+    "timestamp": "2026-12-18T03:46:56.142062+00:00",
+    "generated_at": "2026-12-18T03:46:56.142062+00:00",
+    "observed_at": "2026-12-18T03:44:41+00:00",
+    "headline": "Clear heat before a change",
+    "location": {
+      "name": "Subiaco",
+      "latitude": -31.94968846053525,
+      "longitude": 115.8209179391477,
+      "timezone": "Australia/Perth"
+    },
+    "current_conditions": {
+      "feels_like_c": 35.48,
+      "humidity": 34,
+      "cloud_cover_pct": 0,
+      "wind_speed_kmh": 22.212,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-18T03:44:41+00:00",
+      "temperature_c": 34.94,
+      "temperature_f": 94.892,
+      "wind_speed_mph": 13.802290000000001,
+      "wind_direction": 10,
+      "description": "clear sky",
+      "sunrise": "2026-12-17T21:06:07+00:00",
+      "sunset": "2026-12-18T11:20:07+00:00",
+      "is_day": true
+    },
+    "report_summary": "Subiaco is clear and warm at 34.9°C, with a northerly wind near 22 km/h. It feels about 35.5°C.",
+    "color_code": "#E9A64A"
   }
 ]
