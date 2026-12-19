@@ -368,5 +368,42 @@
     },
     "report_summary": "Mascot is overcast at about 19°C, with light winds. The latest one-hour observation recorded 0.1 mm of rain.",
     "color_code": "#8799A5"
+  },
+  {
+    "timestamp": "2026-12-19T03:42:37.834509+00:00",
+    "generated_at": "2026-12-19T03:42:37.834509+00:00",
+    "observed_at": "2026-12-19T03:42:30+00:00",
+    "headline": "A muted afternoon",
+    "location": {
+      "name": "Mascot",
+      "latitude": -33.93664315847782,
+      "longitude": 151.1685403196299,
+      "timezone": "Australia/Sydney"
+    },
+    "current_conditions": {
+      "feels_like_c": 22.14,
+      "humidity": 73,
+      "cloud_cover_pct": 97,
+      "wind_speed_kmh": 3.204,
+      "wind_gust_kmh": 8.064000000000002,
+      "wind_gust_mph": 5.010880000000001,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-19T03:42:30+00:00",
+      "temperature_c": 21.98,
+      "temperature_f": 71.564,
+      "wind_speed_mph": 1.99093,
+      "wind_direction": 227,
+      "description": "overcast clouds",
+      "sunrise": "2026-12-18T18:39:51+00:00",
+      "sunset": "2026-12-19T09:04:26+00:00",
+      "is_day": true
+    },
+    "report_summary": "Mascot is overcast at 22°C, with light winds and 73% humidity. It feels close to 22°C.",
+    "color_code": "#778899"
   }
 ]
