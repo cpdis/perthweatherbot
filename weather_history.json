@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-12T06:19:16.392716+00:00",
-    "generated_at": "2026-12-12T06:19:16.392716+00:00",
-    "observed_at": "2026-12-12T06:19:02+00:00",
-    "headline": "A breezy, cloud-softened afternoon",
-    "location": {
-      "name": "Subiaco",
-      "latitude": -31.94970991165453,
-      "longitude": 115.8206662129371,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 24.25,
-      "humidity": 59,
-      "cloud_cover_pct": 75,
-      "wind_speed_kmh": 24.084000000000003,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-12T06:19:02+00:00",
-      "temperature_c": 24.23,
-      "temperature_f": 75.614,
-      "wind_speed_mph": 14.965530000000001,
-      "wind_direction": 240,
-      "description": "broken clouds",
-      "sunrise": "2026-12-11T21:04:21+00:00",
-      "sunset": "2026-12-12T11:16:16+00:00",
-      "is_day": true
-    },
-    "report_summary": "Subiaco is 24°C, feeling much the same, beneath broken cloud. A southwesterly wind is blowing at about 24 km/h.",
-    "color_code": "#A8B9C6"
-  },
-  {
     "timestamp": "2026-12-13T05:00:06.039948+00:00",
     "generated_at": "2026-12-13T05:00:06.039948+00:00",
     "observed_at": "2026-12-13T04:59:58+00:00",
@@ -405,5 +368,42 @@
     },
     "report_summary": "Mascot is overcast at 22°C, with light winds and 73% humidity. It feels close to 22°C.",
     "color_code": "#778899"
+  },
+  {
+    "timestamp": "2026-12-19T17:26:25.412839+00:00",
+    "generated_at": "2026-12-19T17:26:25.412839+00:00",
+    "observed_at": "2026-12-19T17:26:19+00:00",
+    "headline": "Drizzle over Bend",
+    "location": {
+      "name": "Bend",
+      "latitude": 44.06818598253805,
+      "longitude": -121.3405065231865,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": 4.12,
+      "humidity": 90,
+      "cloud_cover_pct": 75,
+      "wind_speed_kmh": 14.832,
+      "wind_gust_kmh": 24.084000000000003,
+      "wind_gust_mph": 14.965530000000001,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": 0.54,
+      "snow_mm": null,
+      "rain_1h_mm": 0.54,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-19T17:26:19+00:00",
+      "temperature_c": 6.89,
+      "temperature_f": 44.402,
+      "wind_speed_mph": 9.21644,
+      "wind_direction": 240,
+      "description": "light intensity drizzle",
+      "sunrise": "2026-12-19T15:36:10+00:00",
+      "sunset": "2026-12-20T00:28:54+00:00",
+      "is_day": true
+    },
+    "report_summary": "At 9:26 a.m., light drizzle falls under mostly cloudy skies. It is 6.9°C, feeling closer to 4°C, with breezes and stronger gusts.",
+    "color_code": "#708090"
   }
 ]
