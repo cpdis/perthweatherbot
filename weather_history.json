@@ -405,5 +405,42 @@
     },
     "report_summary": "At 9:26 a.m., light drizzle falls under mostly cloudy skies. It is 6.9°C, feeling closer to 4°C, with breezes and stronger gusts.",
     "color_code": "#708090"
+  },
+  {
+    "timestamp": "2026-12-20T03:28:53.587391+00:00",
+    "generated_at": "2026-12-20T03:28:53.587391+00:00",
+    "observed_at": "2026-12-20T03:28:46+00:00",
+    "headline": "Drizzle in the evening hush",
+    "location": {
+      "name": "Bend",
+      "latitude": 44.06819083981114,
+      "longitude": -121.3403845373863,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": -0.47,
+      "humidity": 94,
+      "cloud_cover_pct": 100,
+      "wind_speed_kmh": 11.124,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-20T03:28:46+00:00",
+      "temperature_c": 2.58,
+      "temperature_f": 36.644,
+      "wind_speed_mph": 6.91233,
+      "wind_direction": 320,
+      "description": "light intensity drizzle",
+      "sunrise": "2026-12-19T15:36:10+00:00",
+      "sunset": "2026-12-20T00:28:54+00:00",
+      "is_day": false
+    },
+    "report_summary": "Bend is overcast with light drizzle at 2.6°C; it feels closer to −0.5°C. A light breeze is blowing.",
+    "color_code": "#657985"
   }
 ]
