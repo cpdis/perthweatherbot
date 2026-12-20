@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-13T05:00:06.039948+00:00",
-    "generated_at": "2026-12-13T05:00:06.039948+00:00",
-    "observed_at": "2026-12-13T04:59:58+00:00",
-    "headline": "Clear light, steady breeze",
-    "location": {
-      "name": "Wembley Downs",
-      "latitude": -31.91188670507232,
-      "longitude": 115.7676597584385,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 23.15,
-      "humidity": 56,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 27.791999999999998,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-13T04:59:58+00:00",
-      "temperature_c": 23.3,
-      "temperature_f": 73.94,
-      "wind_speed_mph": 17.26964,
-      "wind_direction": 260,
-      "description": "clear sky",
-      "sunrise": "2026-12-12T21:04:53+00:00",
-      "sunset": "2026-12-13T11:17:04+00:00",
-      "is_day": true
-    },
-    "report_summary": "Wembley Downs is clear and 23.3°C, with a westerly wind around 28 km/h. It feels close to the measured temperature.",
-    "color_code": "#87B8D8"
-  },
-  {
     "timestamp": "2026-12-14T04:05:38.701514+00:00",
     "generated_at": "2026-12-14T04:05:38.701514+00:00",
     "observed_at": "2026-12-14T04:05:29+00:00",
@@ -442,5 +405,42 @@
     },
     "report_summary": "Bend is overcast with light drizzle at 2.6°C; it feels closer to −0.5°C. A light breeze is blowing.",
     "color_code": "#657985"
+  },
+  {
+    "timestamp": "2026-12-20T17:35:34.795065+00:00",
+    "generated_at": "2026-12-20T17:35:34.795065+00:00",
+    "observed_at": "2026-12-20T17:35:27+00:00",
+    "headline": "Bend in the fog",
+    "location": {
+      "name": "Bend",
+      "latitude": 44.06817414758636,
+      "longitude": -121.3403614807629,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": 4.31,
+      "humidity": 89,
+      "cloud_cover_pct": 100,
+      "wind_speed_kmh": 4.824000000000001,
+      "wind_gust_kmh": 12.888,
+      "wind_gust_mph": 8.008460000000001,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-20T17:35:27+00:00",
+      "temperature_c": 5.13,
+      "temperature_f": 41.234,
+      "wind_speed_mph": 2.99758,
+      "wind_direction": 260,
+      "description": "fog",
+      "sunrise": "2026-12-20T15:36:43+00:00",
+      "sunset": "2026-12-21T00:29:19+00:00",
+      "is_day": true
+    },
+    "report_summary": "Fog hangs over Bend beneath a fully clouded sky. The temperature is 5°C, with light winds.",
+    "color_code": "#87939A"
   }
 ]
