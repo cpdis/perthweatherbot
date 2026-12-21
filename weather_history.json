@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-14T04:05:38.701514+00:00",
-    "generated_at": "2026-12-14T04:05:38.701514+00:00",
-    "observed_at": "2026-12-14T04:05:29+00:00",
-    "headline": "Clear light over Perth",
-    "location": {
-      "name": "Perth",
-      "latitude": -31.95403514250888,
-      "longitude": 115.8526122259038,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 25,
-      "humidity": 48,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 24.084000000000003,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-14T04:05:29+00:00",
-      "temperature_c": 25.17,
-      "temperature_f": 77.30600000000001,
-      "wind_speed_mph": 14.965530000000001,
-      "wind_direction": 230,
-      "description": "clear sky",
-      "sunrise": "2026-12-13T21:04:41+00:00",
-      "sunset": "2026-12-14T11:17:30+00:00",
-      "is_day": true
-    },
-    "report_summary": "Perth is clear and about 25°C, feeling close to the air temperature. A southwesterly breeze is blowing at around 24 km/h.",
-    "color_code": "#E9B96E"
-  },
-  {
     "timestamp": "2026-12-15T10:30:54.352497+00:00",
     "generated_at": "2026-12-15T10:30:54.352497+00:00",
     "observed_at": "2026-12-15T10:25:39+00:00",
@@ -479,5 +442,42 @@
     },
     "report_summary": "Bend is overcast with light drizzle at 2.7°C, feeling closer to −4°C. South-southwesterly winds are strong, around 69 km/h with gusts near 94 km/h.",
     "color_code": "#586979"
+  },
+  {
+    "timestamp": "2026-12-21T21:25:40.883891+00:00",
+    "generated_at": "2026-12-21T21:25:40.883891+00:00",
+    "observed_at": "2026-12-21T21:18:42+00:00",
+    "headline": "Snow on the afternoon air",
+    "location": {
+      "name": "Bend",
+      "latitude": 44.06818595339494,
+      "longitude": -121.3403852754027,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": -4.25,
+      "humidity": 55,
+      "cloud_cover_pct": 47,
+      "wind_speed_kmh": 14.472,
+      "wind_gust_kmh": 27.36,
+      "wind_gust_mph": 17.0012,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": 0.76,
+      "rain_1h_mm": null,
+      "snow_1h_mm": 0.76,
+      "timestamp": "2026-12-21T21:18:42+00:00",
+      "temperature_c": 0.04,
+      "temperature_f": 32.072,
+      "wind_speed_mph": 8.99274,
+      "wind_direction": 244,
+      "description": "snow",
+      "sunrise": "2026-12-21T15:37:15+00:00",
+      "sunset": "2026-12-22T00:29:45+00:00",
+      "is_day": true
+    },
+    "report_summary": "Bend is seeing snow at 0°C, with a feels-like temperature near −4°C. Winds are around 14 km/h, with stronger gusts.",
+    "color_code": "#9CCFE8"
   }
 ]
