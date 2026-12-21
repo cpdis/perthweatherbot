@@ -442,5 +442,42 @@
     },
     "report_summary": "Fog hangs over Bend beneath a fully clouded sky. The temperature is 5°C, with light winds.",
     "color_code": "#87939A"
+  },
+  {
+    "timestamp": "2026-12-21T03:47:39.121487+00:00",
+    "generated_at": "2026-12-21T03:47:39.121487+00:00",
+    "observed_at": "2026-12-21T03:47:33+00:00",
+    "headline": "Drizzle Under a Dark Sky",
+    "location": {
+      "name": "Bend",
+      "latitude": 44.06819987653088,
+      "longitude": -121.3404867512588,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": -4.34,
+      "humidity": 79,
+      "cloud_cover_pct": 100,
+      "wind_speed_kmh": 68.50800000000001,
+      "wind_gust_kmh": 94.464,
+      "wind_gust_mph": 58.69888,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-21T03:47:33+00:00",
+      "temperature_c": 2.66,
+      "temperature_f": 36.788,
+      "wind_speed_mph": 42.57011000000001,
+      "wind_direction": 200,
+      "description": "light intensity drizzle",
+      "sunrise": "2026-12-20T15:36:43+00:00",
+      "sunset": "2026-12-21T00:29:19+00:00",
+      "is_day": false
+    },
+    "report_summary": "Bend is overcast with light drizzle at 2.7°C, feeling closer to −4°C. South-southwesterly winds are strong, around 69 km/h with gusts near 94 km/h.",
+    "color_code": "#586979"
   }
 ]
