@@ -479,5 +479,42 @@
     },
     "report_summary": "Bend is seeing snow at 0°C, with a feels-like temperature near −4°C. Winds are around 14 km/h, with stronger gusts.",
     "color_code": "#9CCFE8"
+  },
+  {
+    "timestamp": "2026-12-22T05:22:03.552280+00:00",
+    "generated_at": "2026-12-22T05:22:03.552280+00:00",
+    "observed_at": "2026-12-22T05:21:51+00:00",
+    "headline": "Under a winter-gray sky",
+    "location": {
+      "name": "Bend",
+      "latitude": 44.05873377905188,
+      "longitude": -121.3149351983129,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": -4.46,
+      "humidity": 78,
+      "cloud_cover_pct": 100,
+      "wind_speed_kmh": 5.5440000000000005,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-22T05:21:51+00:00",
+      "temperature_c": -2.31,
+      "temperature_f": 27.842,
+      "wind_speed_mph": 3.44498,
+      "wind_direction": 260,
+      "description": "overcast clouds",
+      "sunrise": "2026-12-21T15:37:06+00:00",
+      "sunset": "2026-12-22T00:29:41+00:00",
+      "is_day": false
+    },
+    "report_summary": "Bend is overcast at −2°C, with a light breeze; it feels closer to −4°C. No current precipitation amount is available.",
+    "color_code": "#586779"
   }
 ]
