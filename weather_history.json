@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16T06:18:31.547040+00:00",
-    "generated_at": "2026-12-16T06:18:31.547040+00:00",
-    "observed_at": "2026-12-16T06:18:23+00:00",
-    "headline": "Clear, wind-brushed afternoon",
-    "location": {
-      "name": "Shenton Park",
-      "latitude": -31.95662982819589,
-      "longitude": 115.8200428736718,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 28.91,
-      "humidity": 48,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 31.5,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-16T06:18:23+00:00",
-      "temperature_c": 28.57,
-      "temperature_f": 83.426,
-      "wind_speed_mph": 19.57375,
-      "wind_direction": 240,
-      "description": "clear sky",
-      "sunrise": "2026-12-15T21:05:24+00:00",
-      "sunset": "2026-12-16T11:18:55+00:00",
-      "is_day": true
-    },
-    "report_summary": "Shenton Park is clear and 28.6°C, with a feels-like temperature near 29°C. The wind is brisk at 31.5 km/h.",
-    "color_code": "#D7A95B"
-  },
-  {
     "timestamp": "2026-12-16T21:29:55.975796+00:00",
     "generated_at": "2026-12-16T21:29:55.975796+00:00",
     "observed_at": "2026-12-16T21:29:43+00:00",
@@ -553,5 +516,42 @@
     },
     "report_summary": "Bend is clear and about −3°C, with a light breeze. It feels closer to −7°C.",
     "color_code": "#71859A"
+  },
+  {
+    "timestamp": "2026-12-23T19:26:28.724419+00:00",
+    "generated_at": "2026-12-23T19:26:28.724419+00:00",
+    "observed_at": "2026-12-23T19:26:20+00:00",
+    "headline": "Cold light over Bend",
+    "location": {
+      "name": "Bend",
+      "latitude": 44.06820659929913,
+      "longitude": -121.3404747378431,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": -5.07,
+      "humidity": 69,
+      "cloud_cover_pct": 20,
+      "wind_speed_kmh": 16.092,
+      "wind_gust_kmh": 30.564,
+      "wind_gust_mph": 18.992130000000003,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-23T19:26:20+00:00",
+      "temperature_c": -0.38,
+      "temperature_f": 31.316,
+      "wind_speed_mph": 9.99939,
+      "wind_direction": 221,
+      "description": "few clouds",
+      "sunrise": "2026-12-23T15:38:09+00:00",
+      "sunset": "2026-12-24T00:30:46+00:00",
+      "is_day": true
+    },
+    "report_summary": "Bend is at about −0.4°C under a few clouds, with a southwest breeze near 16 km/h and gusts around 31 km/h. It feels closer to −5°C.",
+    "color_code": "#9BAFC0"
   }
 ]
