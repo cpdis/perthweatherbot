@@ -1,79 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16T21:29:55.975796+00:00",
-    "generated_at": "2026-12-16T21:29:55.975796+00:00",
-    "observed_at": "2026-12-16T21:29:43+00:00",
-    "headline": "Dawn under scattered cloud",
-    "location": {
-      "name": "Subiaco",
-      "latitude": -31.9496967304938,
-      "longitude": 115.8206634728019,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 19.13,
-      "humidity": 67,
-      "cloud_cover_pct": 31,
-      "wind_speed_kmh": 25.92,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-16T21:29:43+00:00",
-      "temperature_c": 19.39,
-      "temperature_f": 66.902,
-      "wind_speed_mph": 16.1064,
-      "wind_direction": 100,
-      "description": "scattered clouds",
-      "sunrise": "2026-12-16T21:05:45+00:00",
-      "sunset": "2026-12-17T11:19:30+00:00",
-      "is_day": true
-    },
-    "report_summary": "Subiaco is 19°C with scattered clouds and a moderate easterly wind of about 26 km/h. Humidity is 67%.",
-    "color_code": "#9AAFC2"
-  },
-  {
-    "timestamp": "2026-12-17T04:30:19.197091+00:00",
-    "generated_at": "2026-12-17T04:30:19.197091+00:00",
-    "observed_at": "2026-12-17T04:30:09+00:00",
-    "headline": "Clear heat over Perth",
-    "location": {
-      "name": "Perth",
-      "latitude": -31.95402886643329,
-      "longitude": 115.8528455069949,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 35.42,
-      "humidity": 33,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 12.96,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-17T04:30:09+00:00",
-      "temperature_c": 35.05,
-      "temperature_f": 95.09,
-      "wind_speed_mph": 8.0532,
-      "wind_direction": 70,
-      "description": "clear sky",
-      "sunrise": "2026-12-16T21:05:36+00:00",
-      "sunset": "2026-12-17T11:19:23+00:00",
-      "is_day": true
-    },
-    "report_summary": "At 12:30, Perth is clear and about 35°C, with a light breeze and low humidity. It feels similarly hot.",
-    "color_code": "#E9A85B"
-  },
-  {
     "timestamp": "2026-12-17T18:11:42.231307+00:00",
     "generated_at": "2026-12-17T18:11:42.231307+00:00",
     "observed_at": "2026-12-17T18:11:28+00:00",
@@ -553,5 +479,42 @@
     },
     "report_summary": "Bend is at about −0.4°C under a few clouds, with a southwest breeze near 16 km/h and gusts around 31 km/h. It feels closer to −5°C.",
     "color_code": "#9BAFC0"
+  },
+  {
+    "timestamp": "2026-12-24T04:43:40.075319+00:00",
+    "generated_at": "2026-12-24T04:43:40.075319+00:00",
+    "observed_at": "2026-12-24T04:43:34+00:00",
+    "headline": "Snow in the dark",
+    "location": {
+      "name": "Sisters",
+      "latitude": 43.9909669450372,
+      "longitude": -121.6603533873778,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": -11.54,
+      "humidity": 87,
+      "cloud_cover_pct": 100,
+      "wind_speed_kmh": 16.596,
+      "wind_gust_kmh": 54.036,
+      "wind_gust_mph": 33.57737,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": 0.11,
+      "rain_1h_mm": null,
+      "snow_1h_mm": 0.11,
+      "timestamp": "2026-12-24T04:43:34+00:00",
+      "temperature_c": -5.52,
+      "temperature_f": 22.064,
+      "wind_speed_mph": 10.312570000000001,
+      "wind_direction": 233,
+      "description": "light snow",
+      "sunrise": "2026-12-23T15:39:09+00:00",
+      "sunset": "2026-12-24T00:32:19+00:00",
+      "is_day": false
+    },
+    "report_summary": "Sisters is under full cloud with light snow at −5.5°C. A steady breeze is gusting to 54 km/h, making it feel closer to −12°C.",
+    "color_code": "#647789"
   }
 ]
