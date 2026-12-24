@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17T18:11:42.231307+00:00",
-    "generated_at": "2026-12-17T18:11:42.231307+00:00",
-    "observed_at": "2026-12-17T18:11:28+00:00",
-    "headline": "A warm, cloud-muted night",
-    "location": {
-      "name": "Subiaco",
-      "latitude": -31.9496880495014,
-      "longitude": 115.8209171015671,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 27.64,
-      "humidity": 56,
-      "cloud_cover_pct": 100,
-      "wind_speed_kmh": 9.251999999999999,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-17T18:11:28+00:00",
-      "temperature_c": 26.85,
-      "temperature_f": 80.33,
-      "wind_speed_mph": 5.74909,
-      "wind_direction": 360,
-      "description": "overcast clouds",
-      "sunrise": "2026-12-17T21:06:06+00:00",
-      "sunset": "2026-12-18T11:20:05+00:00",
-      "is_day": false
-    },
-    "report_summary": "Subiaco is overcast at 26.9°C, with a light northerly breeze around 9 km/h. It feels close to 28°C.",
-    "color_code": "#718696"
-  },
-  {
     "timestamp": "2026-12-18T03:46:56.142062+00:00",
     "generated_at": "2026-12-18T03:46:56.142062+00:00",
     "observed_at": "2026-12-18T03:44:41+00:00",
@@ -516,5 +479,42 @@
     },
     "report_summary": "Sisters is under full cloud with light snow at −5.5°C. A steady breeze is gusting to 54 km/h, making it feel closer to −12°C.",
     "color_code": "#647789"
+  },
+  {
+    "timestamp": "2026-12-24T19:21:43.164865+00:00",
+    "generated_at": "2026-12-24T19:21:43.164865+00:00",
+    "observed_at": "2026-12-24T19:21:30+00:00",
+    "headline": "A gray, gusty midday",
+    "location": {
+      "name": "Bend",
+      "latitude": 44.06820855810906,
+      "longitude": -121.3404420312443,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": 0.26,
+      "humidity": 51,
+      "cloud_cover_pct": 98,
+      "wind_speed_kmh": 17.712,
+      "wind_gust_kmh": 38.628,
+      "wind_gust_mph": 24.003010000000003,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-24T19:21:30+00:00",
+      "temperature_c": 4.11,
+      "temperature_f": 39.398,
+      "wind_speed_mph": 11.00604,
+      "wind_direction": 226,
+      "description": "overcast clouds",
+      "sunrise": "2026-12-24T15:38:33+00:00",
+      "sunset": "2026-12-25T00:31:20+00:00",
+      "is_day": true
+    },
+    "report_summary": "Bend is 4°C beneath overcast skies, with winds around 18 km/h and gusts near 39 km/h. It feels close to 0°C.",
+    "color_code": "#747B82"
   }
 ]

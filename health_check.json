@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T04:43:33.606330",
+  "timestamp": "2026-12-24T19:21:30.277735",
   "overall_status": "healthy",
   "summary": {
     "total_checks": 5,
@@ -14,7 +14,7 @@
       "details": [
         "OpenWeather API key configured",
         "OpenAI API key configured",
-        "Location: Sisters"
+        "Location: Bend"
       ]
     },
     {
@@ -41,7 +41,7 @@
     {
       "name": "OpenWeather API",
       "status": "healthy",
-      "response_time_ms": 77.131,
+      "response_time_ms": 314.032,
       "details": "HTTP 200"
     }
   ]
