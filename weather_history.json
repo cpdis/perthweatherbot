@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18T03:46:56.142062+00:00",
-    "generated_at": "2026-12-18T03:46:56.142062+00:00",
-    "observed_at": "2026-12-18T03:44:41+00:00",
-    "headline": "Clear heat before a change",
-    "location": {
-      "name": "Subiaco",
-      "latitude": -31.94968846053525,
-      "longitude": 115.8209179391477,
-      "timezone": "Australia/Perth"
-    },
-    "current_conditions": {
-      "feels_like_c": 35.48,
-      "humidity": 34,
-      "cloud_cover_pct": 0,
-      "wind_speed_kmh": 22.212,
-      "wind_gust_kmh": null,
-      "wind_gust_mph": null,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-18T03:44:41+00:00",
-      "temperature_c": 34.94,
-      "temperature_f": 94.892,
-      "wind_speed_mph": 13.802290000000001,
-      "wind_direction": 10,
-      "description": "clear sky",
-      "sunrise": "2026-12-17T21:06:07+00:00",
-      "sunset": "2026-12-18T11:20:07+00:00",
-      "is_day": true
-    },
-    "report_summary": "Subiaco is clear and warm at 34.9°C, with a northerly wind near 22 km/h. It feels about 35.5°C.",
-    "color_code": "#E9A64A"
-  },
-  {
     "timestamp": "2026-12-18T17:58:03.264977+00:00",
     "generated_at": "2026-12-18T17:58:03.264977+00:00",
     "observed_at": "2026-12-18T17:57:55+00:00",
@@ -516,5 +479,42 @@
     },
     "report_summary": "Bend is 4°C beneath overcast skies, with winds around 18 km/h and gusts near 39 km/h. It feels close to 0°C.",
     "color_code": "#747B82"
+  },
+  {
+    "timestamp": "2026-12-25T04:27:14.560921+00:00",
+    "generated_at": "2026-12-25T04:27:14.560921+00:00",
+    "observed_at": "2026-12-25T04:27:07+00:00",
+    "headline": "A quiet, clouded Christmas Eve",
+    "location": {
+      "name": "Bend",
+      "latitude": 44.06813280551885,
+      "longitude": -121.3402409514726,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": -2.74,
+      "humidity": 81,
+      "cloud_cover_pct": 100,
+      "wind_speed_kmh": 14.472,
+      "wind_gust_kmh": 32.184,
+      "wind_gust_mph": 19.99878,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-25T04:27:07+00:00",
+      "temperature_c": 1.27,
+      "temperature_f": 34.286,
+      "wind_speed_mph": 8.99274,
+      "wind_direction": 201,
+      "description": "overcast clouds",
+      "sunrise": "2026-12-24T15:38:33+00:00",
+      "sunset": "2026-12-25T00:31:20+00:00",
+      "is_day": false
+    },
+    "report_summary": "Bend is overcast tonight at about 1°C, with a steady breeze and stronger gusts. It feels closer to −3°C.",
+    "color_code": "#647785"
   }
 ]
