@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18T17:58:03.264977+00:00",
-    "generated_at": "2026-12-18T17:58:03.264977+00:00",
-    "observed_at": "2026-12-18T17:57:55+00:00",
-    "headline": "A quiet, clouded dawn",
-    "location": {
-      "name": "Mascot",
-      "latitude": -33.93664315847782,
-      "longitude": 151.1685403196299,
-      "timezone": "Australia/Sydney"
-    },
-    "current_conditions": {
-      "feels_like_c": 18.91,
-      "humidity": 81,
-      "cloud_cover_pct": 99,
-      "wind_speed_kmh": 4.824000000000001,
-      "wind_gust_kmh": 11.268,
-      "wind_gust_mph": 7.00181,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": 0.1,
-      "snow_mm": null,
-      "rain_1h_mm": 0.1,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-18T17:57:55+00:00",
-      "temperature_c": 18.85,
-      "temperature_f": 65.93,
-      "wind_speed_mph": 2.99758,
-      "wind_direction": 153,
-      "description": "overcast clouds",
-      "sunrise": "2026-12-18T18:39:51+00:00",
-      "sunset": "2026-12-19T09:04:26+00:00",
-      "is_day": false
-    },
-    "report_summary": "Mascot is overcast at about 19°C, with light winds. The latest one-hour observation recorded 0.1 mm of rain.",
-    "color_code": "#8799A5"
-  },
-  {
     "timestamp": "2026-12-19T03:42:37.834509+00:00",
     "generated_at": "2026-12-19T03:42:37.834509+00:00",
     "observed_at": "2026-12-19T03:42:30+00:00",
@@ -516,5 +479,42 @@
     },
     "report_summary": "Bend is overcast tonight at about 1°C, with a steady breeze and stronger gusts. It feels closer to −3°C.",
     "color_code": "#647785"
+  },
+  {
+    "timestamp": "2026-12-25T19:10:43.111056+00:00",
+    "generated_at": "2026-12-25T19:10:43.111056+00:00",
+    "observed_at": "2026-12-25T19:10:36+00:00",
+    "headline": "Clear, cold noon",
+    "location": {
+      "name": "Bend",
+      "latitude": 44.06820868413001,
+      "longitude": -121.3403954144134,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": -1.32,
+      "humidity": 67,
+      "cloud_cover_pct": 0,
+      "wind_speed_kmh": 22.212,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-25T19:10:36+00:00",
+      "temperature_c": 3.31,
+      "temperature_f": 37.958,
+      "wind_speed_mph": 13.802290000000001,
+      "wind_direction": 220,
+      "description": "clear sky",
+      "sunrise": "2026-12-25T15:38:54+00:00",
+      "sunset": "2026-12-26T00:31:56+00:00",
+      "is_day": true
+    },
+    "report_summary": "Bend is clear at 3°C, with a feels-like temperature near −1°C and wind around 22 km/h.",
+    "color_code": "#8CAFC2"
   }
 ]
