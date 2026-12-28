@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-21T21:25:40.883891+00:00",
-    "generated_at": "2026-12-21T21:25:40.883891+00:00",
-    "observed_at": "2026-12-21T21:18:42+00:00",
-    "headline": "Snow on the afternoon air",
-    "location": {
-      "name": "Bend",
-      "latitude": 44.06818595339494,
-      "longitude": -121.3403852754027,
-      "timezone": "America/Los_Angeles"
-    },
-    "current_conditions": {
-      "feels_like_c": -4.25,
-      "humidity": 55,
-      "cloud_cover_pct": 47,
-      "wind_speed_kmh": 14.472,
-      "wind_gust_kmh": 27.36,
-      "wind_gust_mph": 17.0012,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": 0.76,
-      "rain_1h_mm": null,
-      "snow_1h_mm": 0.76,
-      "timestamp": "2026-12-21T21:18:42+00:00",
-      "temperature_c": 0.04,
-      "temperature_f": 32.072,
-      "wind_speed_mph": 8.99274,
-      "wind_direction": 244,
-      "description": "snow",
-      "sunrise": "2026-12-21T15:37:15+00:00",
-      "sunset": "2026-12-22T00:29:45+00:00",
-      "is_day": true
-    },
-    "report_summary": "Bend is seeing snow at 0°C, with a feels-like temperature near −4°C. Winds are around 14 km/h, with stronger gusts.",
-    "color_code": "#9CCFE8"
-  },
-  {
     "timestamp": "2026-12-22T05:22:03.552280+00:00",
     "generated_at": "2026-12-22T05:22:03.552280+00:00",
     "observed_at": "2026-12-22T05:21:51+00:00",
@@ -516,5 +479,42 @@
     },
     "report_summary": "Sisters is overcast at −3.6°C, with a south wind around 17 km/h and gusts near 58 km/h. It feels closer to −9°C.",
     "color_code": "#596878"
+  },
+  {
+    "timestamp": "2026-12-28T23:10:30.311136+00:00",
+    "generated_at": "2026-12-28T23:10:30.311136+00:00",
+    "observed_at": "2026-12-28T23:10:18+00:00",
+    "headline": "A low gray afternoon",
+    "location": {
+      "name": "Bend",
+      "latitude": 44.06829525833375,
+      "longitude": -121.3296598972985,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": 7.75,
+      "humidity": 45,
+      "cloud_cover_pct": 95,
+      "wind_speed_kmh": 8.064000000000002,
+      "wind_gust_kmh": 20.916,
+      "wind_gust_mph": 12.99697,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-28T23:10:18+00:00",
+      "temperature_c": 8.93,
+      "temperature_f": 48.074,
+      "wind_speed_mph": 5.010880000000001,
+      "wind_direction": 113,
+      "description": "overcast clouds",
+      "sunrise": "2026-12-28T15:39:42+00:00",
+      "sunset": "2026-12-29T00:33:55+00:00",
+      "is_day": true
+    },
+    "report_summary": "Bend is overcast at 9°C, feeling closer to 8°C, with a light breeze and occasional stronger gusts.",
+    "color_code": "#667786"
   }
 ]
