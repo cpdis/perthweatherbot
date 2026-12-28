@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-21T03:47:39.121487+00:00",
-    "generated_at": "2026-12-21T03:47:39.121487+00:00",
-    "observed_at": "2026-12-21T03:47:33+00:00",
-    "headline": "Drizzle Under a Dark Sky",
-    "location": {
-      "name": "Bend",
-      "latitude": 44.06819987653088,
-      "longitude": -121.3404867512588,
-      "timezone": "America/Los_Angeles"
-    },
-    "current_conditions": {
-      "feels_like_c": -4.34,
-      "humidity": 79,
-      "cloud_cover_pct": 100,
-      "wind_speed_kmh": 68.50800000000001,
-      "wind_gust_kmh": 94.464,
-      "wind_gust_mph": 58.69888,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-21T03:47:33+00:00",
-      "temperature_c": 2.66,
-      "temperature_f": 36.788,
-      "wind_speed_mph": 42.57011000000001,
-      "wind_direction": 200,
-      "description": "light intensity drizzle",
-      "sunrise": "2026-12-20T15:36:43+00:00",
-      "sunset": "2026-12-21T00:29:19+00:00",
-      "is_day": false
-    },
-    "report_summary": "Bend is overcast with light drizzle at 2.7°C, feeling closer to −4°C. South-southwesterly winds are strong, around 69 km/h with gusts near 94 km/h.",
-    "color_code": "#586979"
-  },
-  {
     "timestamp": "2026-12-21T21:25:40.883891+00:00",
     "generated_at": "2026-12-21T21:25:40.883891+00:00",
     "observed_at": "2026-12-21T21:18:42+00:00",
@@ -516,5 +479,42 @@
     },
     "report_summary": "Bend is at 1.8°C under broken clouds, with a light southerly breeze; it feels closer to −1.4°C.",
     "color_code": "#768A9B"
+  },
+  {
+    "timestamp": "2026-12-28T04:33:21.341632+00:00",
+    "generated_at": "2026-12-28T04:33:21.341632+00:00",
+    "observed_at": "2026-12-28T04:33:14+00:00",
+    "headline": "A cold, clouded evening",
+    "location": {
+      "name": "Sisters",
+      "latitude": 43.99018603855118,
+      "longitude": -121.65885836304,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": -9.19,
+      "humidity": 82,
+      "cloud_cover_pct": 94,
+      "wind_speed_kmh": 16.956,
+      "wind_gust_kmh": 57.6,
+      "wind_gust_mph": 35.792,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2026-12-28T04:33:14+00:00",
+      "temperature_c": -3.57,
+      "temperature_f": 25.574,
+      "wind_speed_mph": 10.53627,
+      "wind_direction": 184,
+      "description": "overcast clouds",
+      "sunrise": "2026-12-27T15:40:30+00:00",
+      "sunset": "2026-12-28T00:34:48+00:00",
+      "is_day": false
+    },
+    "report_summary": "Sisters is overcast at −3.6°C, with a south wind around 17 km/h and gusts near 58 km/h. It feels closer to −9°C.",
+    "color_code": "#596878"
   }
 ]
