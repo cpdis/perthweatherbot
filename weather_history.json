@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-24T04:43:40.075319+00:00",
-    "generated_at": "2026-12-24T04:43:40.075319+00:00",
-    "observed_at": "2026-12-24T04:43:34+00:00",
-    "headline": "Snow in the dark",
-    "location": {
-      "name": "Sisters",
-      "latitude": 43.9909669450372,
-      "longitude": -121.6603533873778,
-      "timezone": "America/Los_Angeles"
-    },
-    "current_conditions": {
-      "feels_like_c": -11.54,
-      "humidity": 87,
-      "cloud_cover_pct": 100,
-      "wind_speed_kmh": 16.596,
-      "wind_gust_kmh": 54.036,
-      "wind_gust_mph": 33.57737,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": 0.11,
-      "rain_1h_mm": null,
-      "snow_1h_mm": 0.11,
-      "timestamp": "2026-12-24T04:43:34+00:00",
-      "temperature_c": -5.52,
-      "temperature_f": 22.064,
-      "wind_speed_mph": 10.312570000000001,
-      "wind_direction": 233,
-      "description": "light snow",
-      "sunrise": "2026-12-23T15:39:09+00:00",
-      "sunset": "2026-12-24T00:32:19+00:00",
-      "is_day": false
-    },
-    "report_summary": "Sisters is under full cloud with light snow at −5.5°C. A steady breeze is gusting to 54 km/h, making it feel closer to −12°C.",
-    "color_code": "#647789"
-  },
-  {
     "timestamp": "2026-12-24T19:21:43.164865+00:00",
     "generated_at": "2026-12-24T19:21:43.164865+00:00",
     "observed_at": "2026-12-24T19:21:30+00:00",
@@ -516,5 +479,42 @@
     },
     "report_summary": "Bend is at 3°C with light rain and about 75% cloud cover. A southerly breeze near 15 km/h makes it feel just below freezing.",
     "color_code": "#667788"
+  },
+  {
+    "timestamp": "2026-12-31T04:52:15.243811+00:00",
+    "generated_at": "2026-12-31T04:52:15.243811+00:00",
+    "observed_at": "2026-12-31T04:52:06+00:00",
+    "headline": "Snow in the dark",
+    "location": {
+      "name": "Bend",
+      "latitude": 44.06821671583328,
+      "longitude": -121.3402229985669,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": -6.67,
+      "humidity": 75,
+      "cloud_cover_pct": 20,
+      "wind_speed_kmh": 29.628000000000004,
+      "wind_gust_kmh": 40.752,
+      "wind_gust_mph": 25.322840000000003,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": 0.12,
+      "rain_1h_mm": null,
+      "snow_1h_mm": 0.12,
+      "timestamp": "2026-12-31T04:52:06+00:00",
+      "temperature_c": -0.2,
+      "temperature_f": 31.64,
+      "wind_speed_mph": 18.410510000000002,
+      "wind_direction": 200,
+      "description": "light snow",
+      "sunrise": "2026-12-30T15:40:06+00:00",
+      "sunset": "2026-12-31T00:35:29+00:00",
+      "is_day": false
+    },
+    "report_summary": "Bend is seeing light snow at about -0.2°C, with the air feeling closer to -6.7°C. Winds are around 30 km/h, with stronger gusts.",
+    "color_code": "#71869A"
   }
 ]
