@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-25T04:27:14.560921+00:00",
-    "generated_at": "2026-12-25T04:27:14.560921+00:00",
-    "observed_at": "2026-12-25T04:27:07+00:00",
-    "headline": "A quiet, clouded Christmas Eve",
-    "location": {
-      "name": "Bend",
-      "latitude": 44.06813280551885,
-      "longitude": -121.3402409514726,
-      "timezone": "America/Los_Angeles"
-    },
-    "current_conditions": {
-      "feels_like_c": -2.74,
-      "humidity": 81,
-      "cloud_cover_pct": 100,
-      "wind_speed_kmh": 14.472,
-      "wind_gust_kmh": 32.184,
-      "wind_gust_mph": 19.99878,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-25T04:27:07+00:00",
-      "temperature_c": 1.27,
-      "temperature_f": 34.286,
-      "wind_speed_mph": 8.99274,
-      "wind_direction": 201,
-      "description": "overcast clouds",
-      "sunrise": "2026-12-24T15:38:33+00:00",
-      "sunset": "2026-12-25T00:31:20+00:00",
-      "is_day": false
-    },
-    "report_summary": "Bend is overcast tonight at about 1°C, with a steady breeze and stronger gusts. It feels closer to −3°C.",
-    "color_code": "#647785"
-  },
-  {
     "timestamp": "2026-12-25T19:10:43.111056+00:00",
     "generated_at": "2026-12-25T19:10:43.111056+00:00",
     "observed_at": "2026-12-25T19:10:36+00:00",
@@ -516,5 +479,42 @@
     },
     "report_summary": "Bend is overcast at 3°C, with a light southerly breeze. It feels close to 2°C.",
     "color_code": "#708090"
+  },
+  {
+    "timestamp": "2027-01-01T05:10:13.032663+00:00",
+    "generated_at": "2027-01-01T05:10:13.032663+00:00",
+    "observed_at": "2027-01-01T05:10:03+00:00",
+    "headline": "A quiet winter night",
+    "location": {
+      "name": "Bend",
+      "latitude": 44.06818343057957,
+      "longitude": -121.3403489452149,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": -4.14,
+      "humidity": 80,
+      "cloud_cover_pct": 100,
+      "wind_speed_kmh": 9.251999999999999,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": null,
+      "snow_mm": null,
+      "rain_1h_mm": null,
+      "snow_1h_mm": null,
+      "timestamp": "2027-01-01T05:10:03+00:00",
+      "temperature_c": -0.88,
+      "temperature_f": 30.416,
+      "wind_speed_mph": 5.74909,
+      "wind_direction": 200,
+      "description": "overcast clouds",
+      "sunrise": "2026-12-31T15:40:13+00:00",
+      "sunset": "2027-01-01T00:36:18+00:00",
+      "is_day": false
+    },
+    "report_summary": "Bend is overcast at about −1°C, with a light breeze; it feels closer to −4°C.",
+    "color_code": "#52677A"
   }
 ]
