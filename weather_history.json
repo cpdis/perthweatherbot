@@ -1,42 +1,5 @@
 [
   {
-    "timestamp": "2026-12-26T17:54:47.903350+00:00",
-    "generated_at": "2026-12-26T17:54:47.903350+00:00",
-    "observed_at": "2026-12-26T17:54:40+00:00",
-    "headline": "A windy, cloud-laced morning",
-    "location": {
-      "name": "Bend",
-      "latitude": 44.068213029277,
-      "longitude": -121.3404368439641,
-      "timezone": "America/Los_Angeles"
-    },
-    "current_conditions": {
-      "feels_like_c": -2.29,
-      "humidity": 83,
-      "cloud_cover_pct": 75,
-      "wind_speed_kmh": 22.212,
-      "wind_gust_kmh": 33.336,
-      "wind_gust_mph": 20.71462,
-      "precipitation_probability": null,
-      "precipitation_probability_pct": null,
-      "rain_mm": null,
-      "snow_mm": null,
-      "rain_1h_mm": null,
-      "snow_1h_mm": null,
-      "timestamp": "2026-12-26T17:54:40+00:00",
-      "temperature_c": 2.55,
-      "temperature_f": 36.59,
-      "wind_speed_mph": 13.802290000000001,
-      "wind_direction": 210,
-      "description": "broken clouds",
-      "sunrise": "2026-12-26T15:39:14+00:00",
-      "sunset": "2026-12-27T00:32:34+00:00",
-      "is_day": true
-    },
-    "report_summary": "Bend is at 2.6°C beneath broken clouds, with a 22 km/h wind and gusts to 33 km/h. It feels closer to -2°C.",
-    "color_code": "#8498A8"
-  },
-  {
     "timestamp": "2026-12-27T04:03:11.174072+00:00",
     "generated_at": "2026-12-27T04:03:11.174072+00:00",
     "observed_at": "2026-12-27T04:03:01+00:00",
@@ -516,5 +479,42 @@
     },
     "report_summary": "Light snow is falling under a fully clouded sky in Bend. It is −2°C, feels near −8°C, with winds around 19 km/h.",
     "color_code": "#71839A"
+  },
+  {
+    "timestamp": "2027-01-02T18:50:11.958423+00:00",
+    "generated_at": "2027-01-02T18:50:11.958423+00:00",
+    "observed_at": "2027-01-02T18:50:06+00:00",
+    "headline": "Rain before the snow",
+    "location": {
+      "name": "Bend",
+      "latitude": 44.06818372822268,
+      "longitude": -121.3403524600207,
+      "timezone": "America/Los_Angeles"
+    },
+    "current_conditions": {
+      "feels_like_c": -2.45,
+      "humidity": 70,
+      "cloud_cover_pct": 0,
+      "wind_speed_kmh": 11.124,
+      "wind_gust_kmh": null,
+      "wind_gust_mph": null,
+      "precipitation_probability": null,
+      "precipitation_probability_pct": null,
+      "rain_mm": 0.51,
+      "snow_mm": null,
+      "rain_1h_mm": 0.51,
+      "snow_1h_mm": null,
+      "timestamp": "2027-01-02T18:50:06+00:00",
+      "temperature_c": 0.94,
+      "temperature_f": 33.692,
+      "wind_speed_mph": 6.91233,
+      "wind_direction": 130,
+      "description": "light rain",
+      "sunrise": "2027-01-02T15:40:20+00:00",
+      "sunset": "2027-01-03T00:38:02+00:00",
+      "is_day": true
+    },
+    "report_summary": "Bend is at 1°C with light rain and a feels-like temperature near −2°C. The reported wind is about 11 km/h.",
+    "color_code": "#A9B9C8"
   }
 ]
